@@ -2,7 +2,7 @@
 
 Python console programs for the OS activity on CPU scheduling and deadlock avoidance.
 
-**Source code:** PASTE_YOUR_LINK_HERE
+**Source code:** [PASTE_YOUR_LINK_HERE](https://github.com/Secretus1204/CS19-Second-Laboratory-Exam)
 
 ## Requirements
 - Python 3.7 or newer (no extra libraries needed)
