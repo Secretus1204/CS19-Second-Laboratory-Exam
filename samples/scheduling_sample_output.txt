@@ -1,0 +1,112 @@
+CPU SCHEDULING SIMULATOR
+------------------------------------------------------------
+Enter number of processes: 5
+
+Process P1
+  Arrival time: 0
+  Burst time  : 5
+
+Process P2
+  Arrival time: 1
+  Burst time  : 3
+
+Process P3
+  Arrival time: 2
+  Burst time  : 8
+
+Process P4
+  Arrival time: 3
+  Burst time  : 6
+
+Process P5
+  Arrival time: 4
+  Burst time  : 2
+
+Choose a scheduling algorithm:
+  1. First Come First Serve (FCFS)       [Non-preemptive]
+  2. Shortest Job First (SJF)            [Non-preemptive]
+  3. Round Robin (RR)                    [Preemptive]
+  4. Shortest Remaining Time First (SRTF)[Preemptive]
+  5. Run all of the above
+Enter choice (1-5): 5
+Enter time quantum for Round Robin: 2
+
+============================================================
+FIRST COME FIRST SERVE (Non-preemptive)
+============================================================
+
+Gantt Chart:
++------+------+------+------+------+
+|  P1  |  P2  |  P3  |  P4  |  P5  |
++------+------+------+------+------+
+0      5      8      16     22     24
+
+Process    AT   BT    CT   TAT    WT
+P1          0    5     5     5     0
+P2          1    3     8     7     4
+P3          2    8    16    14     6
+P4          3    6    22    19    13
+P5          4    2    24    20    18
+
+Average Waiting Time    : 8.20
+Average Turnaround Time : 13.00
+
+============================================================
+SHORTEST JOB FIRST (Non-preemptive)
+============================================================
+
+Gantt Chart:
++------+------+------+------+------+
+|  P1  |  P5  |  P2  |  P4  |  P3  |
++------+------+------+------+------+
+0      5      7      10     16     24
+
+Process    AT   BT    CT   TAT    WT
+P1          0    5     5     5     0
+P2          1    3    10     9     6
+P3          2    8    24    22    14
+P4          3    6    16    13     7
+P5          4    2     7     3     1
+
+Average Waiting Time    : 5.60
+Average Turnaround Time : 10.40
+
+============================================================
+ROUND ROBIN (Preemptive, Quantum = 2)
+============================================================
+
+Gantt Chart:
++------+------+------+------+------+------+------+------+------+------+------+------+------+
+|  P1  |  P2  |  P3  |  P1  |  P4  |  P5  |  P2  |  P3  |  P1  |  P4  |  P3  |  P4  |  P3  |
++------+------+------+------+------+------+------+------+------+------+------+------+------+
+0      2      4      6      8      10     12     13     15     16     18     20     22     24
+
+Process    AT   BT    CT   TAT    WT
+P1          0    5    16    16    11
+P2          1    3    13    12     9
+P3          2    8    24    22    14
+P4          3    6    22    19    13
+P5          4    2    12     8     6
+
+Average Waiting Time    : 10.60
+Average Turnaround Time : 15.40
+
+============================================================
+SHORTEST REMAINING TIME FIRST (Preemptive)
+============================================================
+
+Gantt Chart:
++------+------+------+------+------+------+
+|  P1  |  P2  |  P5  |  P1  |  P4  |  P3  |
++------+------+------+------+------+------+
+0      1      4      6      10     16     24
+
+Process    AT   BT    CT   TAT    WT
+P1          0    5    10    10     5
+P2          1    3     4     3     0
+P3          2    8    24    22    14
+P4          3    6    16    13     7
+P5          4    2     6     2     0
+
+Average Waiting Time    : 5.20
+Average Turnaround Time : 10.00
